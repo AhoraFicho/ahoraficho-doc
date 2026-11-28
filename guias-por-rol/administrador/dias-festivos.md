@@ -162,20 +162,29 @@ Si tu empresa tiene varios centros de trabajo en diferentes localidades, cada un
 
 ## Importar calendario de festivos
 
-AhoraFicho permite importar calendarios oficiales de festivos para agilizar la configuración.
+AhoraFicho permite importar automáticamente el calendario oficial de festivos desde **festivos.io**, una fuente pública que recoge los datos del **BOE** y de los boletines autonómicos. Incluye festivos **nacionales, autonómicos y locales**.
 
-### Importar festivos oficiales
+### Importar festivos con la API
 
 1. Ve a **"Configuraciones"** → **"Días Festivos"**
-2. Haz clic en **"Importar calendario"**
-3. Selecciona el año y la comunidad autónoma
-4. Haz clic en **"Importar"**
-5. El sistema cargará automáticamente los festivos nacionales y autonómicos
+2. Haz clic en **"Importar"** y selecciona la pestaña **"Importar desde API"**
+3. Elige el **edificio** y el **año**
+4. Selecciona la **Comunidad Autónoma** del centro de trabajo
+5. (Opcional) Marca **"Incluir festivos locales (municipio)"** y elige la **provincia** y el **municipio** del centro de trabajo; los desplegables se rellenan en cascada al elegir la comunidad
+6. Ajusta qué tipos quieres importar: **nacionales**, **autonómicos** y/o **locales**
+7. Haz clic en **"Previsualizar"** para revisar la lista de festivos (verás una columna de estado que indica si cada fecha ya existe)
+8. Haz clic en **"Importar"**
 
-![Importar festivos](/assets/images/placeholder-importar-festivos.png)
+Los festivos se guardan con su tipo correcto (nacional, autonómico o local) y se colorean en el calendario según ese tipo.
+
+{: .tip }
+> **Multi-centro**: repite la importación por cada edificio, seleccionando la comunidad y el municipio de cada centro. Así cada oficina tendrá sus festivos locales (por ejemplo San Isidro en Madrid o La Mercè en Barcelona).
 
 {: .note }
-> Tras importar, **revisa siempre** los festivos locales específicos de tu municipio, ya que estos pueden variar según el año y no siempre están incluidos en las importaciones automáticas.
+> También puedes importar desde un **archivo CSV** en la primera pestaña, útil para festivos de empresa o casos no cubiertos por la fuente oficial.
+
+{: .warning }
+> Si marcas **"Sobrescribir existentes"**, los festivos ya guardados de ese edificio en las fechas importadas se reemplazarán. Revísalo antes de confirmar.
 
 ---
 
