@@ -33,6 +33,9 @@ Es un **reporte automático** que analiza los fichajes de entrada de tus emplead
 {: .tip }
 > Este reporte es especialmente útil para **Managers y Administradores** que necesitan supervisar la puntualidad de su equipo sin tener que revisar manualmente cada fichaje.
 
+{: .warning }
+> **Horarios con mucha flexibilidad**: este reporte compara cada entrada con la hora del horario **más la flexibilidad configurada**. Si tus horarios tienen una flexibilidad grande (por ejemplo, 120 minutos), es posible que no se registre ningún retraso porque nadie la supera. Para medir el retraso real sobre la hora del horario y reportarlo a dirección, usa el **[Control de Jornada](/reportes/control-jornada/)**, que además detecta las pausas de comida por debajo de un umbral.
+
 ---
 
 ## Acceder al Reporte de Impuntualidades
@@ -379,3 +382,4 @@ Si tienes dudas sobre cómo interpretar o usar el reporte:
 - 👉 [Asignar Horarios](/guias-por-rol/administrador/asignar-horarios/)
 - 👉 [Resumen Diario por Departamento](/reportes/resumen-diario-departamento/)
 - 👉 [Informe para Inspección de Trabajo](/reportes/informe-inspeccion-trabajo/)
+- 👉 [Control de Jornada](/reportes/control-jornada/)

@@ -25,6 +25,7 @@ Estos reportes te ayudan a supervisar el día a día de tu equipo:
 - **[Resumen Diario por Departamento](/reportes/resumen-diario-departamento/)**: Visualiza los fichajes, horas trabajadas e incidencias de cada día.
 - **[Resumen Semanal por Departamento](/reportes/resumen-semanal-departamento/)**: Analiza el rendimiento semanal de tu equipo.
 - **[Reporte de Impuntualidades](/reportes/reporte-impuntualidades/)**: Detecta retrasos en las entradas de los empleados.
+- **[Control de Jornada](/reportes/control-jornada/)**: Entradas tardías sobre el horario real de cada trabajador (sin flexibilidad) y pausas de comida bajo umbral, exportable a Excel.
 - **Reporte horas nocturnas**: Horas trabajadas en franja nocturna.
 - **Bolsa horas extras** (si el módulo está activo): Saldos del banco de horas extras del equipo.
 - **Resumen Ausencias**: Visión general de ausencias de la empresa (solo Administradores).
@@ -110,6 +111,10 @@ Ideal para Managers que necesitan revisar el cumplimiento horario de su equipo c
 
 Detecta automáticamente retrasos y genera alertas cuando un empleado llega tarde de forma recurrente.
 
+👉 [Control de Jornada](/reportes/control-jornada/)
+
+Entradas tardías sobre el horario real de cada trabajador (sin aplicar flexibilidad) y pausas de comida bajo umbral, con exportación a Excel para reportes a dirección.
+
 ### Para cumplimiento legal
 👉 [Informe para Inspección de Trabajo](/reportes/informe-inspeccion-trabajo/)
 
@@ -174,4 +179,5 @@ Si tienes dudas sobre qué reporte usar o cómo generarlo:
 - 👉 [Informe para Inspección de Trabajo](/reportes/informe-inspeccion-trabajo/) (⚠️ MUY IMPORTANTE)
 - 👉 [Reporte Mensual](/reportes/reporte-mensual/)
 - 👉 [Reporte de Impuntualidades](/reportes/reporte-impuntualidades/)
+- 👉 [Control de Jornada](/reportes/control-jornada/)
 - 👉 [Resumen Diario por Departamento](/reportes/resumen-diario-departamento/)
