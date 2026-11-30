@@ -23,7 +23,7 @@ Genera el informe mensual completo de fichajes por empleado, ideal para el cálc
 
 ## ¿Qué es el Reporte Mensual?
 
-Es un **informe completo en PDF** que contiene todos los fichajes de un empleado (o departamento) durante un mes (o un año entero). A diferencia de las exportaciones oficiales de inspección (que se generan desde la Gestión de Fichajes), el reporte mensual está pensado para uso interno:
+Es un **informe completo en PDF o Excel** que contiene todos los fichajes de un empleado (o departamento) durante un mes (o un año entero). A diferencia de las exportaciones oficiales de inspección (que se generan desde la Gestión de Fichajes), el reporte mensual está pensado para uso interno:
 
 - 💰 **Cálculo de nóminas**: Verificar horas trabajadas para el pago mensual
 - 📊 **Auditorías internas**: Documentar el cumplimiento horario
@@ -85,19 +85,24 @@ Puedes incluir comentarios que aparecerán al final del PDF:
 - "Empleado con reducción de jornada autorizada"
 - "Período con baja médica del 20 al 25"
 
-### Paso 5: Descargar el PDF
+### Paso 5: Elegir el formato y descargar el informe
 
-1. Haz clic en **"Descargar Informe"**
-2. El PDF se genera y se abre en una **pestaña nueva**, con el visor de PDF de tu navegador o de tu dispositivo
-3. Desde el visor puedes hacer zoom sobre el documento y guardarlo en tu sistema
+1. En el desplegable **"Formato"**, elige **PDF** (por defecto) o **Excel**
+2. Haz clic en **"Descargar Informe"**
+3. Según el formato:
+   - **PDF**: se abre en una **pestaña nueva**, con el visor de PDF de tu navegador o de tu dispositivo; desde el visor puedes hacer zoom sobre el documento y guardarlo en tu sistema
+   - **Excel**: el archivo **.xlsx se descarga directamente** a tu equipo
 
 ![Descargar informe mensual](/assets/images/placeholder-descargar-reporte-mensual.png)
 
 {: .tip }
-> El archivo se genera con nombre descriptivo: `Informe_[ID de empleado]_[Mes][Año].pdf` para facilitar su organización.
+> El archivo se genera con nombre descriptivo: `Informe_[ID de empleado]_[Mes][Año].pdf` (o `.xlsx` si elegiste Excel) para facilitar su organización.
 
 {: .note }
-> En la **app móvil**, la pestaña nueva se abre fuera del visor integrado, de modo que puedes ampliar el documento con el lector de PDF que tengas instalado en el teléfono. El enlace de apertura es temporal: si tardas en consultarlo, vuelve a generarlo desde la pantalla del informe.
+> En la **app móvil**, la pestaña nueva del PDF se abre fuera del visor integrado, de modo que puedes ampliar el documento con el lector de PDF que tengas instalado en el teléfono. El enlace de apertura es temporal: si tardas en consultarlo, vuelve a generarlo desde la pantalla del informe.
+
+{: .tip }
+> **El Excel replica el informe PDF**: mismas filas por día, columnas Horas Teóricas / Horas Efectivas / Diferencia / Concepto, pares de fichajes (E1, S1...), colores por tipo de día, fila TOTALES con el mismo cuadre y bloque de comentarios. Ambos formatos se generan a partir de los mismos datos.
 
 ### Paso 6: Enviar el informe por email (opcional)
 
@@ -106,7 +111,8 @@ Si prefieres enviarlo directamente al trabajador sin descargarlo:
 1. Configura el informe como en los pasos anteriores
 2. Haz clic en **"Enviar por email"**
 3. Se abre una ventana con el **email del trabajador ya rellenado**; puedes cambiarlo por otra dirección si lo necesitas
-4. Pulsa **"Enviar"**: el destinatario recibe el informe en PDF como **adjunto**
+4. La ventana muestra el **formato seleccionado** en el formulario; el informe se adjunta en ese formato (PDF o Excel)
+5. Pulsa **"Enviar"**: el destinatario recibe el informe como **adjunto**
 
 ![Enviar informe por email](/assets/images/placeholder-enviar-reporte-mensual-email.png)
 
@@ -422,7 +428,7 @@ Actualmente no en un solo PDF. Debes generar un PDF por cada empleado. Sin embar
 
 ### ¿A qué email llega el informe con "Enviar por email"?
 
-Se rellena automáticamente el email del trabajador seleccionado, pero puedes cambiarlo por cualquier otra dirección en la ventana de envío antes de mandarlo. El informe viaja siempre como **adjunto en PDF**.
+Se rellena automáticamente el email del trabajador seleccionado, pero puedes cambiarlo por cualquier otra dirección en la ventana de envío antes de mandarlo. El informe viaja como **adjunto**, en el formato seleccionado en el formulario (PDF o Excel).
 
 ---
 
