@@ -311,7 +311,8 @@ Un check del horario que pide al empleado **una frase breve describiendo lo que 
 
 **¿Dónde se ve el informe?**
 
-- En **"Empresa" → "Gestión de Fichajes"**, nueva columna **"Informe de jornada"** con el texto (se incluye en las exportaciones).
+- En **"Empresa" → "Gestión de Fichajes"**, columna **"Informe de jornada"** con el texto completo (queda oculta por defecto; muéstrala desde el selector de columnas de la tabla).
+- El informe se incluye en las exportaciones de inspección **"Registro detallado"** (Excel y PDF).
 - Al **editar un fichaje** desde la gestión, el informe aparece como campo de texto editable, por si hay que corregirlo.
 
 {: .tip }

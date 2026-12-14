@@ -87,6 +87,7 @@ Filtra por empleado, departamento, edificio y rango de fechas según lo que requ
 - ✅ **Ausencias justificadas**: vacaciones, bajas, permisos
 - ✅ **Observaciones**: notas de modificaciones de fichaje (con quién las aprobó), comentarios por jornada
 - ✅ **Aprobado por / Fecha aprobación**: en el Excel consolidado y en los PDF, quién validó cada cambio de fichaje y cuándo
+- ✅ **Informe de jornada**: en el Excel y el PDF de **registro detallado**, la frase que escribió el trabajador al finalizar su jornada (si su horario lo requiere)
 
 ![Descargar informe](/assets/images/placeholder-descargar-informe-pdf.png)
 
@@ -323,5 +324,5 @@ Si tienes dudas sobre cómo generar o presentar el informe:
 
 ---
 
-**Última actualización**: Octubre 2026
+**Última actualización**: Diciembre 2026
 **Normativa aplicable**: RD 8/2019 y Estatuto de los Trabajadores
