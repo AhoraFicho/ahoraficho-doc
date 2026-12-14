@@ -49,6 +49,11 @@ Como empleado en AhoraFicho, puedes:
 - Cambiar tu contraseña
 - Configurar tus notificaciones (email y push)
 
+### 📦 Entregas de material
+- Consultar el material que te han entregado
+- **Firmar la recogida** desde la app
+- Descargar el justificante en PDF
+
 ---
 
 ## Módulos disponibles
@@ -62,6 +67,7 @@ Dependiendo de la configuración de tu empresa, también podrás acceder a:
 | **Servicios** | Gestionar servicios asignados |
 | **Documentos** | Acceder a documentos de empresa |
 | **Banco de horas** | Consultar y compensar tus horas extras |
+| **Entregas de material** | Consultar el material entregado, firmar la recogida y descargar el justificante |
 
 ---
 
@@ -86,6 +92,9 @@ Cómo ver tu historial, resúmenes y estadísticas.
 
 ### [Consultar Mi Horario](/guias-por-rol/empleado/consultar-mi-horario/)
 Consulta tu horario de la semana actual, la siguiente o de cualquier otra semana desde el panel principal.
+
+### [Mis Entregas](/guias-por-rol/empleado/mis-entregas/)
+Consulta el material que te han entregado, firma la recogida y descarga el justificante.
 
 ### [Notificaciones](/guias-por-rol/empleado/notificaciones/)
 Configura qué avisos recibes por email y push.

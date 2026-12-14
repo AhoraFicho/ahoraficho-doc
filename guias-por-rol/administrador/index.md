@@ -62,6 +62,13 @@ Como administrador de AhoraFicho, tienes acceso completo a la gestión de tu emp
 - Exportación de datos
 - Estadísticas de la empresa
 
+### 📦 Entregas de Material
+- Crear el catálogo de material (EPIs, uniformes, herramientas...)
+- Registrar entregas en kit y gestionar la firma del trabajador
+- Renovaciones automáticas con avisos
+- Devoluciones y anulaciones con trazabilidad
+- Anexo de inspección y exportación Excel
+
 ### ⚙️ Configuración Avanzada
 - Tipos de ausencias personalizados
 - Tipos de gastos
@@ -106,6 +113,9 @@ Impedir solicitudes de vacaciones en fechas concretas por edificio.
 
 #### [Copias de Seguridad](/guias-por-rol/administrador/copias-seguridad/)
 Configurar copias automáticas de la base de datos a tu servidor FTP o FTPS.
+
+#### [Entregas de Material](/guias-por-rol/administrador/entregas-de-material/)
+Registrar entregas de EPIs y material con firma de recogida, renovaciones e informe para inspección.
 
 </div>
 

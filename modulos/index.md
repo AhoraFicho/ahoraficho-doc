@@ -31,6 +31,7 @@ AhoraFicho se organiza en módulos: dos siempre activos por requerimiento legal 
 | **[Servicios](/modulos/servicios/)** | Programación y control de servicios (limpieza, mantenimiento...) |
 | **[Documentos](/modulos/documentos/)** | Distribución de documentos con acuse de recibo |
 | **[Espacios](/modulos/espacios/)** | Reserva de salas, escritorios y recursos compartidos con calendario y aprobaciones |
+| **[Entregas de material](/modulos/entregas/)** | Entrega de EPIs, uniformes y herramientas con firma de recogida y avisos de renovación |
 
 {: .note }
 > La activación de los módulos opcionales la realiza el equipo de AhoraFicho según el plan contratado. Contacta con soporte@ahoraficho.es.

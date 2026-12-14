@@ -38,7 +38,7 @@ AhoraFicho.es es una plataforma web de **control horario digital** diseñada esp
 
 ## Módulos disponibles
 
-AhoraFicho cuenta con **6 módulos** que puedes activar según las necesidades de tu empresa:
+AhoraFicho cuenta con **7 módulos** que puedes activar según las necesidades de tu empresa:
 
 | Módulo | Descripción | Estado |
 |:-------|:------------|:-------|
@@ -49,6 +49,7 @@ AhoraFicho cuenta con **6 módulos** que puedes activar según las necesidades d
 | **Servicios** | Control de servicios externos (limpiezas, mantenimiento) | Opcional |
 | **Documentos** | Distribución y acuse de recibo de documentos | Opcional |
 | **[Espacios](/modulos/espacios/)** | Reserva de salas, escritorios y recursos compartidos | Opcional |
+| **[Entregas de material](/modulos/entregas/)** | Entrega de EPIs, uniformes y herramientas con firma de recogida y aviso de renovación | Opcional |
 
 Además, con el **Banco de horas extras** (opcional), los empleados acumulan las horas trabajadas de más y pueden solicitar días compensatorios o compensación económica.
 
@@ -63,6 +64,7 @@ Además, con el **Banco de horas extras** (opcional), los empleados acumulan las
 - [Consultar mi horario](/guias-por-rol/empleado/consultar-mi-horario/)
 - [Solicitar vacaciones](/guias-por-rol/empleado/solicitar-vacaciones/)
 - [¿Olvidé fichar?](/guias-por-rol/empleado/olvide-fichar/)
+- [Mis entregas: firmar la recogida](/guias-por-rol/empleado/mis-entregas/)
 
 ### 👨‍💼 Manager
 - [Validar ausencias del equipo](/guias-por-rol/manager/aprobar-vacaciones/)
@@ -81,6 +83,7 @@ Además, con el **Banco de horas extras** (opcional), los empleados acumulan las
 - [Desactivar usuarios](/guias-por-rol/administrador/desactivar-empleados/)
 - [Copias de seguridad](/guias-por-rol/administrador/copias-seguridad/)
 - [Informe para inspección de trabajo](/reportes/informe-inspeccion-trabajo/)
+- [Entregas de material](/guias-por-rol/administrador/entregas-de-material/)
 
 </div>
 
