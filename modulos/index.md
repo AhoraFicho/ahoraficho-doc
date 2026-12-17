@@ -30,6 +30,7 @@ AhoraFicho se organiza en módulos: dos siempre activos por requerimiento legal 
 | **[Banco de horas extras](/modulos/banco-horas/)** | Acumulación de horas extra, días compensatorios y compensación económica |
 | **[Servicios](/modulos/servicios/)** | Programación y control de servicios (limpieza, mantenimiento...) |
 | **[Documentos](/modulos/documentos/)** | Distribución de documentos con acuse de recibo |
+| **[Entregas de material](/modulos/entregas-de-material/)** | Entrega de equipos y documentos PDF con firma del trabajador |
 | **[Espacios](/modulos/espacios/)** | Reserva de salas, escritorios y recursos compartidos con calendario y aprobaciones |
 | **[Entregas de material](/modulos/entregas/)** | Entrega de EPIs, uniformes y herramientas con firma de recogida y avisos de renovación |
 
