@@ -138,6 +138,62 @@ Cada día de la semana tiene un campo de **descuento de pausa** (en minutos). Es
 {: .important }
 > Si un día tiene descuento de pausa, el trabajador debe fichar **ese tiempo extra** para cubrir la jornada: con 60 minutos de pausa configurados y una jornada de 8 horas, tendrá que fichar 9 horas para que el día salga exacto. Si el empleado sí ficha la pausa (entrada y salida de comer), deja el descuento a **0**.
 
+{: .warning }
+> No configures descuento de pausa en los días **sin horario** (normalmente sábado y domingo): aunque el día no tenga bloques, el descuento se sigue restando de las horas extra fichadas ese día a partir de 6 horas de trabajo. Las pausas que en versiones anteriores se copiaron a los días sin horario se eliminan automáticamente al actualizar la plataforma; si algún horario necesita pausa un día sin horario, vuelve a configurarla después de actualizar.
+
+{: .note }
+> Los cambios en un horario (bloques o pausa) se aplican a partir de ese momento: los días ya calculados en la bolsa de horas extras **no se recalculan solos**. Si el cambio debe afectar a días anteriores (por ejemplo, corriges la pausa de unos sábados ya trabajados), ejecuta **"Reset y recálculo"** con ese rango de fechas desde la gestión de la bolsa.
+
+---
+
+## Modo de jornada: bloques por día o jornada semanal
+
+Al crear o editar un horario, el campo **Modo de jornada** define cómo se calcula la jornada teórica:
+
+| Modo | Cómo se define | Para quién |
+|------|----------------|------------|
+| **Bloques por día (horario fijo)** | Horas de entrada y salida por día de la semana | Equipos con horarios estables o turnos planificados |
+| **Jornada semanal (prorrateo)** | Solo el total de **horas semanales** del contrato | Equipos con turnos que cambian cada día y siempre libran los mismos días a la semana |
+
+---
+
+## Jornada semanal (prorrateo)
+
+El modo **jornada semanal** está pensado para equipos cuyos turnos cambian cada día: en lugar de definir bloques fijos, se marca el **total de horas semanales** del contrato (por ejemplo, 40 horas) y el sistema reparte ese total entre los días que el trabajador ha trabajado esa semana.
+
+### Cómo funciona
+
+1. El trabajador **ficha libremente cada día**, a cualquier hora: no hay hora de entrada esperada ni impuntualidad.
+2. Cada semana, las horas semanales se **reparten a partes iguales entre los días trabajados** (por ejemplo, 40 horas trabajadas en 5 días → 8 horas de jornada por día).
+3. Los días **sin fichajes ni ausencias** se consideran libranza: hasta **2 días de descanso** por semana no generan ningún déficit.
+4. Al final de la semana, el saldo que se añade a la bolsa de horas es el **total fichado menos las horas semanales** del contrato, sin importar cómo se repartieron los días.
+
+{: .tip }
+> Con 40 horas semanales: si el trabajador hace 8 horas de lunes a viernes, la semana sale exacta. Si un día hace 10 horas y otro 6, también sale exacta. Si solo trabaja 4 días pero completa las 40 horas, también. Solo lo que pase del total semanal se suma a la bolsa, y solo lo que falte resta.
+
+### Vacaciones y ausencias
+
+- Las **vacaciones** y las ausencias aprobadas reducen el objetivo de la semana **proporcionalmente**: con 40 horas semanales y un día de vacaciones, la semana exige 32 horas.
+- Un día sin fichar **sin ausencia** aprobada no libra de la obligación: el déficit de esa jornada sale repartido entre los días trabajados de la semana.
+- Si en una semana hay **más de 2 días sin fichar**, los días extra se marcan como incidencia de **día sin fichar** para que el responsable lo revise.
+
+### Qué cambia respecto al horario fijo
+
+- **Sin impuntualidad ni avisos de entrada**: no hay hora de entrada esperada, así que estos avisos no aplican.
+- **Sin déficits por día**: los déficits y extras se calculan sobre el total semanal, no sobre la jornada de cada día.
+- **Día compensatorio**: descuenta del banco las horas que le correspondan del reparto semanal de ese día.
+
+Al elegir **jornada semanal**, el formulario oculta automáticamente las secciones que dependen de bloques fijos y que aquí no aplican: los turnos por día y su pausa, la **flexibilidad horaria**, el **fichaje teórico** de entrada y salida, el **registro de jornada en un paso**, el **corte de media jornada** y las **notificaciones por franja** (aviso de retraso y de ausencia de entrada). Solo se mantienen los datos generales, el total de horas semanales, el **informe de jornada al finalizar** y la opción de **torno nocturno**, que no dependen de las franjas.
+
+{: .important }
+> Al guardar un horario en modo jornada semanal se limpian los bloques por día y las opciones anteriores que tuviera definidos: la jornada pasa a calcularse solo con el total semanal. Si vuelves al modo por bloques, tienes que definir de nuevo los turnos de cada día.
+
+{: .note }
+> En modo jornada semanal, la opción de **torno nocturno** se muestra en la sección **"Fichaje"** del formulario. Márcala si el equipo trabaja jornadas que **cruzan la medianoche**: al llegar las 23:59 el sistema corta automáticamente el fichaje y lo continúa al día siguiente, igual que con los horarios por bloques.
+
+{: .note }
+> El reparto de cada semana se recalcula automáticamente cada noche con los fichajes reales: si el trabajador ficha un día más de la semana, el reparto de los días anteriores se ajusta solo y la bolsa queda cuadrada.
+
 ---
 
 ## Ejemplos de configuración
@@ -207,7 +263,7 @@ Turno 2: (vacío)
 ```
 
 {: .warning }
-> Para turnos que cruzan medianoche (22:00-06:00), el sistema calculará correctamente las horas.
+> Para turnos que cruzan medianoche (22:00-06:00), el sistema calculará correctamente las horas. Además, marca el horario como **torno nocturno** para que, al llegar las 23:59, el fichaje abierto se corte automáticamente y continúe a las 00:00 del día siguiente: así el trabajo nocturno se reparte entre los dos días.
 
 ---
 
@@ -645,3 +701,4 @@ Si tienes problemas al crear horarios:
 
 - 👉 [Asignar Horarios](/guias-por-rol/administrador/asignar-horarios/)
 - 👉 [Dar de alta empleados](/guias-por-rol/administrador/dar-alta-empleados/)
+- 👉 [Consultar Mi Horario (empleado)](/guias-por-rol/empleado/consultar-mi-horario/)
