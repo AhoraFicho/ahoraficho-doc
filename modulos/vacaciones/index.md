@@ -149,6 +149,10 @@ Cada bolsa anual puede tener **fecha de caducidad** (habitualmente 31 de diciemb
 
 El Administrador puede definir **rangos de fechas bloqueadas por edificio** (Configuraciones → "Bloqueos de vacaciones"): en esas fechas los empleados no podrán solicitar vacaciones y verán el error correspondiente (ideal para campañas, cierres de empresa o picos de actividad).
 
+En **Empresa → Calendario de la empresa**, una **franja naranja encima del día** indica que hay un bloqueo en al menos un edificio. Las franjas inferiores siguen mostrando las ausencias. Pasa el cursor sobre el día para consultar el edificio y el motivo.
+
+Al seleccionar un periodo que incluye días bloqueados, el formulario muestra un aviso con los edificios afectados y sus motivos. El aviso se actualiza al cambiar las fechas. Como administrador, puedes continuar con la asignación y guardar sin confirmaciones adicionales.
+
 ---
 
 ## Notificaciones
