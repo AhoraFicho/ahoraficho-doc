@@ -21,7 +21,7 @@ El **módulo de Fichajes** es el sistema de registro de jornada laboral que perm
 ### Características principales
 
 - ⏰ **Registro de entrada/salida**: Los empleados fichan al llegar y al salir
-- 📱 **Múltiples métodos**: Web, App móvil, PIN, RFID (QR próximamente)
+- 📱 **Múltiples métodos**: Web, App móvil, PIN, RFID y QR rotativo
 - 🌍 **Control de ubicación**: GPS y restricción por IP (opcional)
 - 📊 **Historial completo**: Todos los fichajes quedan registrados
 - 🔏 **Cierre mensual**: El trabajador puede cerrar y firmar su mes con confirmación de fichajes
@@ -90,9 +90,15 @@ Fichar con tarjeta o llavero RFID
 
 👉 [Ver guía: Métodos de Fichaje](/modulos/fichajes/metodos-fichaje/)
 
-### 📷 Fichaje QR (próximamente)
+### 📷 Fichaje QR
 
-El fichaje por código QR estará disponible próximamente. El QR actual de la plataforma sirve para configurar el acceso a la app móvil, no para fichar.
+Fichar escaneando con la app o la web el **código QR rotativo** que muestra el terminal de la entrada: el código cambia cada pocos segundos, no contiene tu identidad y una foto del mismo deja de servir al instante.
+
+- **Ventajas**: Rápido, sin contacto, sin PIN ni tarjetas
+- **Ideal para**: Entradas con tablet/TV y plantilla con móvil
+- **Requiere**: Terminal QR creado por el Administrador y el método habilitado en tu ficha
+
+👉 [Ver guía: Métodos de Fichaje](/modulos/fichajes/metodos-fichaje/)
 
 ---
 
@@ -323,3 +329,4 @@ Si tienes dudas sobre el módulo de Fichajes:
 - 👉 [¿Olvidé Fichar?](/guias-por-rol/empleado/olvide-fichar/)
 - 👉 [Cierre Mensual](/guias-por-rol/empleado/cierres-mensuales/)
 - 👉 [Gestión de Edificios](/guias-por-rol/administrador/gestion-edificios/)
+- 👉 [AhoraFicho IA](/modulos/asistente-ia/)

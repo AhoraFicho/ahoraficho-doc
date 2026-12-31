@@ -326,7 +326,7 @@ Trabajar menos horas de lo habitual por motivos legales.
 
 ### ¿Puedo combinar tipos de ausencias?
 
-Sí, puedes tener una semana de vacaciones seguida de un permiso retribuido.
+Sí. Puedes pedir una mañana de vacaciones y una tarde de asuntos propios en la misma fecha si ambos tipos admiten medias jornadas y tu horario tiene bloques en ambas franjas. Envía una solicitud por franja.
 
 ### ¿Qué pasa si me rechazan un permiso retribuido legal?
 
@@ -346,6 +346,16 @@ Sí, pero el Manager debe aprobar el permiso no retribuido también.
 
 En **"Configuraciones" → "Tipos de Ausencias"** cada tipo tiene las siguientes opciones que deciden cómo se identifica y cómo afectan sus días a los reportes y a la bolsa de horas:
 
+### Permitir medias jornadas
+
+1. Edita el tipo y marca **Permitir medias jornadas**. Inicialmente solo está activado en Vacaciones.
+2. Configura el **Corte de media jornada** en el horario vigente del trabajador. Comprueba también las asignaciones temporales.
+3. En **Empresa → Calendario de la empresa**, selecciona una sola fecha, el tipo, la franja y los trabajadores. Al guardar, revisa los avisos de trabajadores omitidos por horario, solapamiento o saldo insuficiente.
+
+Con bloques de 08:00 a 14:00 y de 15:00 a 17:00 y corte a las 14:00, la mañana dura 360 minutos y la tarde 120. Cada franja consume medio día. Si el tipo cuenta como tiempo efectivo, solo se acreditan los minutos de esa franja que no estén ya fichados. Si es neutro, se excluyen las horas previstas de esa franja. Activar medias jornadas conserva las opciones de cómputo existentes.
+
+Al cambiar el tipo de una media jornada, el destino debe admitirla y disponer de saldo si tiene límite. La franja se conserva también en los cambios masivos.
+
 ### Código (opcional)
 
 Cada tipo puede tener un **código** opcional que lo identifica de forma única sin depender de su identificador interno (que puede ser distinto en cada empresa). AhoraFicho lo usa para localizar tipos concretos: el tipo **Vacaciones** lleva el código `VACACIONES` y el tipo **No disponible** el código `NO DISPONIBLE`. Puedes dejarlo vacío en el resto de tipos.
@@ -355,7 +365,7 @@ Cada tipo puede tener un **código** opcional que lo identifica de forma única 
 | Opción | Efecto en un día aprobado de ese tipo |
 |--------|----------------------------------------|
 | *(sin opciones marcadas)* | El día computa: cuenta su jornada teórica y, si no se trabaja, genera déficit en los reportes y en la bolsa (comportamiento de bajas y permisos sin sueldo). |
-| **Cuenta como tiempo efectivo** | La ausencia suma su duración registrada al tiempo efectivo y el día muestra su **diferencia real**: si fichajes + duración cubren el teórico queda a cero, lo que falte resta (en el informe y en la bolsa) y el exceso suma como overtime (comportamiento de formación o permisos retribuidos computables). |
+| **Cuenta como tiempo efectivo** | La ausencia completa, con su duración registrada, la parte de la jornada que no se fichó: si fichajes + duración cubren el teórico queda a cero y lo que falte resta (en el informe y en la bolsa). Nunca genera horas extras por encima de la jornada (comportamiento de formación o permisos retribuidos computables); la excepción son los días compensatorios, pagados con la bolsa, que computan enteros porque su coste se descuenta aparte. |
 | **No cuenta para la jornada** | El día queda fuera del cómputo por completo, igual que las vacaciones: no cuenta en el total del período ni genera déficit (ideal para asuntos propios retribuidos). Si la ausencia es de media jornada, solo computa la parte trabajada. |
 
 {: .important }
@@ -386,6 +396,7 @@ Es un tipo de ausencia especial que AhoraFicho crea automáticamente al solicita
 - Así queda constancia visual de qué días del rango no están disponibles, tanto para el trabajador como para el responsable que aprueba.
 - No consumen vacaciones, no requieren aprobación propia y acompañan al resto de la solicitud (si la solicitud se confirma en masa, se confirman también).
 - El Administrador puede personalizar su **nombre y color** en "Tipos de Ausencias"; el código `NO DISPONIBLE` debe conservarse para que la identificación automática siga funcionando.
+- Deja sus casillas **«Cuenta como tiempo efectivo»** y **«No cuenta para la jornada»** sin marcar: así el tipo es solo un marcador de calendario y no altera el cálculo del día. Un día "No disponible" sin horario no genera horas negativas y, si ese día se trabaja, lo fichado cuenta como horas extra en la bolsa. Si se marcara «No cuenta para la jornada», esas horas extra dejarían de contarse.
 
 ---
 

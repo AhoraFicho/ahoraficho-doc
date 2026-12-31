@@ -36,6 +36,22 @@ Arriba de la tarjeta tienes dos pestañas:
 
 Los días sin horario asignado muestran la etiqueta **"Día de descanso"**.
 
+### Si tienes jornada semanal (horario sin bloques)
+
+Si tu horario es de **jornada semanal** (sin franjas fijas), la tarjeta no muestra líneas de tiempo: cada día muestra un resumen de tu situación y en la cabecera aparece tu **total de horas semanales** (por ejemplo, *"Jornada semanal · 40 h"*).
+
+| Etiqueta del día | Qué significa |
+|------------------|---------------|
+| **"Trabajado: hh:mm"** | Día con fichajes: muestra el tiempo efectivo trabajado ese día |
+| Nombre de la **ausencia** (p. ej. "Vacaciones") | Día con ausencia registrada, aprobada o pendiente |
+| **"Festivo"** | Día festivo para ti |
+| **"Jornada flexible"** | Hoy o un día futuro sin fichajes ni ausencias: puedes fichar a cualquier hora |
+| **"Día de descanso"** | Día pasado sin fichajes ni ausencias dentro de tus libranzas de la semana |
+| **"Día sin fichajes"** | Día pasado vacío cuando ya se han agotado las libranzas permitidas de la semana |
+
+{: .note }
+Con jornada semanal no hay horarios fijos por día: las horas de la semana se reparten entre los días que realmente trabajas. En **"Próxima semana"** verás tu total semanal y cada día como "Jornada flexible" (o con la ausencia que tengas registrada).
+
 ---
 
 ## Buscar tu horario de cualquier semana
@@ -73,11 +89,11 @@ El horario mostrado tiene en cuenta las **asignaciones de horario** que tu empre
 
 ### ¿Por qué mi semana futura aparece como "Día de descanso"?
 
-Porque aún no tienes horario asignado que cubra esas fechas. Habla con tu administrador para que te asigne un horario o te programe el cambio.
+Porque aún no tienes horario asignado que cubra esas fechas. Habla con tu administrador para que te asigne un horario o te programe el cambio. Con **jornada semanal**, en cambio, los días futuros muestran "Jornada flexible" porque puedes fichar a cualquier hora dentro de tus horas semanales.
 
 ### ¿El buscador muestra mis fichajes de semanas pasadas?
 
-No. El buscador muestra únicamente los bloques planificados de tu horario. Para revisar tus fichajes reales usa la pantalla **"Mis Fichajes"**.
+El buscador muestra el horario planificado, no las marcas de tus fichajes. Para revisar tus fichajes reales usa la pantalla **"Mis Fichajes"**. Con jornada semanal, los días pasados con trabajo muestran el tiempo efectivo calculado ese día, pero sin las horas exactas de entrada y salida.
 
 ### ¿Hasta cuándo puedo consultar?
 

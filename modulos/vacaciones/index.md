@@ -26,7 +26,7 @@ El **módulo de Vacaciones y Ausencias** permite a los empleados solicitar días
 - 📅 **Solicitar ausencias**: Los empleados piden vacaciones, permisos y bajas desde su calendario
 - ✅ **Aprobar/Rechazar**: Los Managers (y Administradores) validan las solicitudes, individual o masivamente
 - 🔁 **Doble aprobación opcional**: Flujo Responsable 1 → Responsable 2 con estado "Pendiente Segunda Aprobación"
-- 🌗 **Media jornada**: Vacaciones de medio día (mañana/tarde) para días sueltos
+- 🌗 **Media jornada**: En los tipos habilitados puedes pedir mañana y tarde por separado en una misma fecha, incluso con tipos distintos.
 - 📊 **Control de días por año**: Saldo por año administrativo con caducidad
 - 🚫 **Bloqueos de vacaciones**: Fechas bloqueadas por edificio (campañas, cierres)
 - 📆 **Calendarios**: De equipo, de empresa y general
@@ -231,3 +231,4 @@ Si tienes dudas sobre vacaciones y ausencias:
 - 👉 [Asignar Vacaciones (Admin)](/guias-por-rol/administrador/asignar-vacaciones/)
 - 👉 [Días Festivos](/guias-por-rol/administrador/dias-festivos/)
 - 👉 [Sincronización con Google Calendar](/modulos/vacaciones/sincronizacion-google-calendar/)
+- 👉 [AhoraFicho IA](/modulos/asistente-ia/)

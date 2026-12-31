@@ -210,7 +210,7 @@ Son las horas **realmente trabajadas**, descontando las pausas:
 > Para nóminas y cálculo de productividad, usa siempre las **Horas Efectivas**, ya que representan el tiempo real de trabajo.
 
 {: .important }
-> **Todo cuadra con la bolsa de horas extras**: el resumen diario, el resumen semanal, el informe mensual y la bolsa de horas extras usan el mismo cálculo. La **Diferencia** de cada día (con el criterio "Ajustada" activado) coincide con lo que la bolsa registra por ese día, y los totales del informe mensual coinciden con la suma de este resumen. Los movimientos de la bolsa que afectan al saldo (pagos, días compensatorios, **ajustes manuales** y anulaciones) aparecen como filas propias con su importe y motivo.
+> **Todo cuadra con la bolsa de horas extras**: el resumen diario, el resumen semanal, el informe mensual y la bolsa de horas extras usan el mismo cálculo. La **Diferencia** de cada día (con el criterio "Ajustada" activado) coincide con lo que la bolsa registra por ese día, y los totales del informe mensual coinciden con la suma de este resumen. Los movimientos de la bolsa que afectan al saldo (pagos, días compensatorios y **ajustes manuales**) aparecen como filas propias con su importe y motivo. Las anulaciones no generan fila: el movimiento anulado y su contrapartida se cancelan y ninguno cuenta, igual que en la bolsa.
 
 ---
 
@@ -219,7 +219,7 @@ Son las horas **realmente trabajadas**, descontando las pausas:
 Al final de la tabla verás una **fila de totales** con:
 
 - **Total Horas Trabajadas**: Suma de todas las horas del período
-- **Total Horas Efectivas**: Suma de todas las horas efectivas del período
+- **Total Horas Efectivas**: Suma de las horas efectivas de jornada del período. Los pagos, compensatorios y ajustes de la bolsa aparecen por separado y afectan a la diferencia, sin cambiar este total.
 
 ![Fila de totales](/assets/images/placeholder-totales-resumen-diario.png)
 

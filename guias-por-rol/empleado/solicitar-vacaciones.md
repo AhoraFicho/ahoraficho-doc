@@ -93,18 +93,20 @@ Selecciona a qué año se imputa la ausencia (año anterior, actual o siguiente)
 
 ### 🌗 Jornada (media jornada)
 
-Para **vacaciones de un solo día**, si tu horario lo permite, puedes elegir:
+Para una **ausencia de un solo día**, si el tipo y tu horario lo permiten, puedes elegir:
 
 - **Jornada completa** (todo el día, 1 día de saldo)
 - **Mañana** (medio día de saldo)
 - **Tarde** (medio día de saldo)
 
 {: .note }
-> La media jornada solo está disponible para vacaciones de **un solo día** y si tu horario tiene configurado el punto de corte de media jornada. Las opciones no disponibles se deshabilitan.
+> Tu horario debe tener un corte de media jornada y horas previstas en la franja. Las solicitudes pendientes y aprobadas ocupan su franja. Una jornada completa ocupa ambas.
+
+Por ejemplo, solicita **Vacaciones → Mañana**. Vuelve a seleccionar la misma fecha y solicita **Asuntos propios → Tarde**. Cada solicitud tiene su propio estado, motivo y justificante cuando corresponda. Se reserva medio día de cada bolsa. Si te rechazan la tarde, puedes volver a solicitarla sin cambiar la mañana.
 
 ### ⏱️ Duración (para permisos)
 
-En todos los tipos salvo vacaciones, puedes indicar la duración del permiso. Es opcional: puedes añadirla o modificarla más tarde desde el listado.
+En media jornada, la duración se calcula automáticamente según los bloques de tu horario. En los permisos de jornada completa que admiten duración puedes indicarla o modificarla más tarde desde el listado.
 
 Según cómo tenga configurada la plataforma tu empresa, el campo de duración se muestra de dos formas:
 
@@ -229,7 +231,7 @@ Puedes **subir partes de confirmación** posteriores desde el listado con el ico
 
 ### Día compensatorio (banco de horas extras)
 
-Si tu empresa tiene el **banco de horas extras** activo, los días compensatorios se solicitan desde **"Mi Trabajo" → "Mi bolsa de horas"** y generan una ausencia de tipo **Compensatorio** que sigue el flujo normal de aprobación.
+Si tu empresa tiene el **banco de horas extras** activo, los días compensatorios se piden desde este mismo formulario (**"Mi Trabajo" → "Mis ausencias"**) eligiendo el tipo **Compensatorio**: déjalo sin duración para un día completo o indica los minutos para unas horas. Sigue el flujo normal de aprobación y, al aprobarse, las horas se descuentan de tu bolsa.
 
 👉 [Ver guía: Banco de horas extras](/modulos/banco-horas/)
 

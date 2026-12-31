@@ -163,6 +163,7 @@ Si tienes dudas, verifica:
 No todas las modificaciones de fichaje pasan por tu listado. Existen **cambios auto-aprobados** que se registran directamente con estado "Aceptada":
 
 - **Salida teórica**: si el horario del empleado lo permite, al fichar la salida después de su hora teórica puede elegir entre "Hora actual" o "Hora teórica". Si elige la teórica, se crea un cambio auto-aprobado con la observación *"Auto-aprobado: fichaje fuera de horario teórico"*.
+- **Entrada teórica**: igual que la salida, cuando el horario lo permite y el empleado ficha una entrada antes o después de su hora teórica (inicio de jornada o vuelta de la pausa) puede elegir entre "Hora actual" o "Hora teórica", y la teórica se registra como cambio auto-aprobado.
 - **Resolución de incidencias**: cuando el empleado usa el botón **"Solucionar"** en un día sin fichajes o con incidencia, los fichajes de corrección se registran como cambios auto-aprobados.
 
 Estos cambios igualmente quedan registrados con su trazabilidad y son visibles en reportes e informes de inspección.

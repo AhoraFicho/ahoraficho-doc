@@ -177,7 +177,7 @@ Selecciona qué métodos de fichaje puede usar este empleado:
 - Al activarlo se solicita el **Tag RFID** (identificador de la tarjeta/llavero)
 
 {: .important }
-> **Fichaje QR**: estará disponible próximamente, por lo que aún no aparece en el alta. Recuerda habilitar al menos un método disponible: si no activas ninguno, el empleado no podrá fichar.
+> **Fichaje QR**: no requiere PIN ni tarjeta. Al activar el check, el trabajador podrá escanear el QR rotativo del terminal de la entrada. Recuerda habilitar al menos un método: si no activas ninguno, el empleado no podrá fichar.
 
 Los métodos se pueden modificar en cualquier momento desde la **edición del trabajador**.
 

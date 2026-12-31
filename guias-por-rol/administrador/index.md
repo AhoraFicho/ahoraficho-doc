@@ -108,6 +108,10 @@ Configurar centros de trabajo y geolocalización.
 #### [Días Festivos](/guias-por-rol/administrador/dias-festivos/)
 Configurar el calendario de festivos de la empresa.
 
+#### [API de festivos y calendarios laborales](/guias-por-rol/administrador/api-calendarios/)
+
+Consultar la planificación y la actividad de los trabajadores desde una integración de nóminas.
+
 #### [Bloqueos de Vacaciones](/guias-por-rol/administrador/bloqueos-vacaciones/)
 Impedir solicitudes de vacaciones en fechas concretas por edificio.
 
@@ -116,6 +120,9 @@ Configurar copias automáticas de la base de datos a tu servidor FTP o FTPS.
 
 #### [Entregas de Material](/guias-por-rol/administrador/entregas-de-material/)
 Registrar entregas de EPIs y material con firma de recogida, renovaciones e informe para inspección.
+
+#### [Liberar verificación en dos pasos](/guias-por-rol/administrador/liberar-verificacion-dos-pasos/)
+Devolver el acceso a un trabajador que ha perdido su app autenticadora.
 
 </div>
 

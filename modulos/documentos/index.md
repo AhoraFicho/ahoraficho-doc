@@ -25,6 +25,7 @@ Sistema de gestión documental integrado para almacenar y organizar archivos de 
 
 - 📁 **Carpetas**: Organiza por tipo de documento
 - ⬆️ **Subir archivos**: PDF, Word, Excel, imágenes
+- 📤 **Subida masiva**: varios PDF a la vez con asociación automática por DNI
 - 🔒 **Privacidad**: Solo empleado y administradores ven sus docs
 - 📧 **Notificaciones**: Alertas cuando se sube un documento
 - ⬇️ **Descargas**: Empleados descargan sus propios docs
@@ -60,6 +61,39 @@ Sistema de gestión documental integrado para almacenar y organizar archivos de 
 4. Sube el documento (el empleado recibirá una notificación)
 
 También puedes subir documentos desde la ficha del trabajador (**"Configuraciones" → "Trabajadores"** → Editar → Documentos).
+
+---
+
+## Subida masiva con asociación por DNI (Administrador)
+
+Para repartir de una sola vez muchos documentos de personas distintas (típicamente las nóminas del mes), usa el botón **"Subida masiva de documentos"** en la pantalla de gestión de documentos.
+
+### Paso 1: Subir los PDF
+
+1. Ve a **"Empresa" → "Gestión de documentos"** y pulsa **"Subida masiva de documentos"**.
+2. Completa el formulario:
+   - **Título**: nombre base que se aplicará a todos los documentos generados (p. ej. "Nóminas Enero 2026").
+   - **Categoría**: carpeta donde se clasificarán.
+   - **Archivo**: selecciona **uno o varios PDF** a la vez.
+   - **Requiere acuse de recibo**: si se marca, cada empleado deberá confirmar la lectura antes de descargar.
+3. Pulsa **"Continuar"**.
+
+{: .note }
+> Solo se admiten ficheros PDF. Si alguno de los ficheros seleccionados no es un PDF válido, se rechaza con un aviso indicando cuáles, y el resto continúa con normalidad.
+
+### Paso 2: Revisar las asignaciones
+
+En la pantalla de asignación verás una miniatura por cada documento detectado:
+
+- El sistema lee cada página de cada PDF y la **asocia automáticamente al trabajador cuyo DNI o NIE aparece en el documento**. Cada documento llega preasignado con la marca **"Detectado por DNI"**.
+- Las páginas consecutivas del mismo trabajador dentro de un mismo PDF se agrupan en un **único documento** (p. ej. una nómina de dos páginas).
+- Si una página no contiene ningún DNI o el DNI no corresponde a ningún trabajador de la empresa, el documento queda **"Sin asignar"**: puedes asignarlo a mano con el botón de asignar o dejarlo sin enviar.
+- Si el mismo DNI aparece asociado a varios trabajadores, el documento se marca con un aviso de **"DNI duplicado"** y debes elegir el destinatario manualmente.
+
+Al confirmar el envío se muestra un resumen con el número de documentos creados y los omitidos. Los documentos sin asignar **no se envían a nadie**.
+
+{: .important }
+> La detección automática necesita que el **DNI esté guardado en la ficha del trabajador**. Si un PDF es un escaneo sin texto legible y tu instalación tiene activada la opción de **IA para subida masiva**, AhoraFichoIA leerá la página para intentar identificar el DNI: esos documentos llegarán marcados como **"Detectado por IA"** y conviene revisarlos antes de enviar. Si una página no se detecta, siempre podrás asignarla manualmente en el paso 2.
 
 ---
 

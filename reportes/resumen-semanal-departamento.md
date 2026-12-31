@@ -195,7 +195,7 @@ AhoraFicho usa el **estándar ISO 8601** para la numeración de semanas:
 Al final de la tabla verás una **fila de totales** con:
 
 - **Total Horas Trabajadas**: Suma de todas las horas del período completo
-- **Total Horas Efectivas**: Suma de todas las horas efectivas del período
+- **Total Horas Efectivas**: Suma de las horas efectivas de jornada del período. Los pagos, compensatorios y ajustes se muestran en **Ajustes de bolsa** y afectan a la diferencia, sin cambiar este total.
 
 ![Fila de totales](/assets/images/placeholder-totales-resumen-semanal.png)
 

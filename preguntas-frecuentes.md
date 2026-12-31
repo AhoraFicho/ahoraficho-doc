@@ -43,6 +43,12 @@ Si tu empresa te ha habilitado el fichaje por PIN o RFID, tus credenciales de te
 
 Sí, ve a **"Mi Perfil"** → **"Cambiar contraseña"**.
 
+### ¿Por qué se bloqueó mi cuenta?
+
+Por seguridad, si se introducen **5 contraseñas incorrectas seguidas**, la cuenta se bloquea temporalmente durante 15 minutos y te llega un email con los datos del intento (fecha, hora, IP y dispositivo). Después de ese tiempo puedes volver a iniciar sesión con tu contraseña correcta, sin necesidad de hacer nada.
+
+Si no reconoces esos intentos, restablece tu contraseña cuanto antes desde **"¿Olvidaste tu contraseña?"**. Tus administradores también reciben un aviso cuando una cuenta se bloquea.
+
 ### ¿Qué navegadores son compatibles?
 
 - ✅ Google Chrome (recomendado)
@@ -151,7 +157,7 @@ Según el Estatuto de los Trabajadores, las vacaciones se interrumpen. Presenta 
 
 ### ¿Puedo solicitar vacaciones de un solo día?
 
-Sí, no hay mínimo de días. Puedes solicitar desde 1 día hasta todo tu saldo disponible. Además, si tu horario lo permite, puedes solicitar vacaciones de media jornada (mañana o tarde) para un día suelto.
+Sí. Para un día suelto puedes elegir mañana o tarde si el tipo de ausencia y tu horario lo permiten. Puedes combinar dos tipos en la misma fecha con dos solicitudes independientes. Cada franja consume 0,5 días de la bolsa correspondiente, si existe.
 
 ---
 

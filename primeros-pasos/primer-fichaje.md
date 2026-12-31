@@ -111,6 +111,16 @@ Si tu horario lo permite y fichas la salida **después de tu hora teórica**, ap
 - **Hora actual**: se registra la hora real en la que fichas
 - **Hora teórica**: se registra tu hora teórica de salida (el ajuste queda registrado como cambio auto-aprobado con su trazabilidad)
 
+### Entrada teórica
+
+Si tu horario lo permite y fichas una entrada **antes o después de tu hora teórica** (inicio de jornada o vuelta de la pausa), aparecerá un aviso: *"Tu hora de entrada difiere de la teórica"* con la pregunta *"¿Con qué hora deseas fichar la entrada?"*:
+
+- **Hora actual**: se registra la hora real en la que fichas
+- **Hora teórica**: se registra tu hora teórica de entrada (el ajuste queda registrado como cambio auto-aprobado con su trazabilidad)
+
+{: .tip }
+> Tu empresa decide si activa estas opciones: se configuran en el **horario** con los checks *"Permitir fichar la entrada con hora teórica"* y *"Permitir fichar la salida con hora teórica"*. Si no están activos, el fichaje se registra siempre con la hora real.
+
 ### Aviso antes de fichar
 
 Si estás fuera de tu ventana horaria habitual, puede aparecer un **aviso previo** antes de registrar el fichaje, con la opción **"Fichar igualmente"** si lo que intentas hacer es correcto.

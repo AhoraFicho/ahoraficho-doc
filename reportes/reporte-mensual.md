@@ -150,13 +150,15 @@ Para cada día del período (una fila por día), con las marcas de entrada y sal
 | 08/10 | 8h | 0m | -08:00 | Sin fichajes | | |
 | 12/10 | — | — | — | Festivo | | |
 | 03/10 | 8h | 8h | 00:00 | Compensatorio (computa como efectivo) | | |
-| 03/10 | — | — | -08:00 | Día compensatorio (bolsa) | | |
 | 10/10 | 0m | 9h 09m | +09:09 | Trabajado sin horario | 08:54 | 18:03 |
+
+{: .note }
+> Los **días compensatorios** aparecen como su día de ausencia (fila "Compensatorio"), sin fila adicional: el descuento de esas horas de la bolsa de horas extras no se muestra en este informe, se consulta en [Banco de horas extras](/modulos/banco-horas/).
 
 - **Horas Teóricas**: jornada del horario asignado para ese día (descuento de pausa incluido). Siempre numérica; "—" en festivos y vacaciones que no computan.
 - **Horas Efectivas**: tiempo real del día: fichajes con la pausa del horario descontada, más la jornada cubierta por ausencias que computan como efectivo. La pausa del horario solo se descuenta cuando ese día se fichan 6 horas o más: en jornadas más cortas no se llegó a hacer la comida y no se resta. Siempre numérica.
 - **Diferencia**: efectivas menos teóricas del día, con signo. Muestra "—" solo en los días que están fuera del total (festivos sin fichar, vacaciones neutras y ausencias que cubren la jornada).
-- **Concepto**: el motivo del día (ausencia, festivo, sin fichajes, trabajado sin horario, ajuste del banco...). Nunca aparece texto dentro de las columnas de horas.
+- **Concepto**: el motivo del día (ausencia, festivo, sin fichajes, trabajado sin horario...). Nunca aparece texto dentro de las columnas de horas.
 
 Al pie de la tabla, la **fila TOTALES** muestra la suma exacta de cada columna, idéntica a la cabecera: el cuadre se verifica de un vistazo, sin sumar a mano.
 
@@ -164,10 +166,10 @@ Al pie de la tabla, la **fila TOTALES** muestra la suma exacta de cada columna, 
 > **Cuadre exacto**: las horas se calculan restando las marcas ya mostradas (truncadas a minutos). La resta manual de E1/S1 del PDF da siempre los mismos minutos que el informe, y la suma de la columna Diferencia coincide con la fila TOTALES.
 
 {: .important }
-> **Un solo cálculo para todo**: el resumen diario, el resumen semanal, este informe mensual y la bolsa de horas extras usan exactamente el mismo cálculo del día. La Diferencia del PDF cuadra con el detalle día a día, y la **Diferencia según bolsa** cuadra con el saldo pendiente de la bolsa de horas extras del trabajador.
+> **Un solo cálculo para todo**: el resumen diario, el resumen semanal, este informe mensual y la bolsa de horas extras usan exactamente el mismo cálculo del día. La Diferencia del PDF cuadra con el detalle día a día. Los movimientos de la bolsa de horas extras (días compensatorios disfrutados, pagos, ajustes manuales) no se muestran en este informe: el saldo real de cada trabajador se consulta en la bolsa de horas extras.
 
 {: .note }
-> **Festivos, ausencias y pendientes** (columna Concepto y color de la fila): los festivos van en naranja y no suman horas si no se trabajan. Las **vacaciones** son días neutros: no suman horas teóricas ni mueven la diferencia. Las **ausencias aprobadas que no son vacaciones** (bajas, permisos sin sueldo...) muestran el horario teórico del día y restan su diferencia real, igual que en la bolsa de horas extras. Las **ausencias que computan como efectivo** suman su duración a las Efectivas y muestran su diferencia real: lo que fichajes + duración no cubran del teórico resta (en el informe y en la bolsa), y el exceso suma como overtime. Las **ausencias pendientes de aprobar** van en amarillo y las horas se calculan como un día normal. Los **ajustes del banco** (días compensatorios, pagos, ajustes manuales, anulaciones) van en naranja con su importe con signo en la Diferencia.
+> **Festivos, ausencias y pendientes** (columna Concepto y color de la fila): los festivos van en naranja y no suman horas si no se trabajan. Las **vacaciones** son días neutros: no suman horas teóricas ni mueven la diferencia. Las **ausencias aprobadas que no son vacaciones** (bajas, permisos sin sueldo...) muestran el horario teórico del día y restan su diferencia real, igual que en la bolsa de horas extras. Las **ausencias que computan como efectivo** suman su duración a las Efectivas y muestran su diferencia real: lo que fichajes + duración no cubran del teórico resta (en el informe y en la bolsa), y el exceso suma como overtime. Las **ausencias pendientes de aprobar** van en amarillo y las horas se calculan como un día normal. Si un mismo día tiene una ausencia **rechazada** y otra **aprobada** (por ejemplo, se volvió a pedir el día), el informe usa la aprobada, igual que la bolsa.
 
 ### 4. Resumen del mes
 
@@ -176,16 +178,11 @@ En la cabecera del PDF aparecen los totales del período (idénticos a la fila T
 - **Horas Teóricas**: suma de la jornada teórica de los días computables
 - **Horas Efectivas**: suma del tiempo real del período (fichajes con pausa + jornadas cubiertas por ausencias computables)
 - **Pausa descontada en el período**: total de pausa restada automáticamente por el horario (solo si hay pausa configurada)
-- **Diferencia**: efectivas menos teóricas, más los ajustes del banco, sin ningún umbral
-- **Diferencia según bolsa**: la misma diferencia con el criterio de la bolsa de horas extras (umbral de overtime positivo y negativo); coincide con el saldo que la bolsa registrará por el período
+- **Diferencia**: efectivas menos teóricas de cada día, sin ningún umbral. No incluye los movimientos de la bolsa de horas extras (días compensatorios disfrutados, pagos o ajustes manuales): el saldo real se consulta en la bolsa
 
 Si algún día se trabajó sin horario asignado, el PDF añade el aviso **"Días trabajados sin horario"** y esas filas aparecen resaltadas.
 
-### 5. Ajustes del banco de horas extras
-
-Si el banco de horas extras está activo y el trabajador tiene en el período pagos en nómina, días compensatorios, ajustes manuales (cargas o descuentos) o anulaciones, aparecen como **filas propias con fondo naranja** y su importe con signo, con el motivo y la fecha de registro. Así la Diferencia Real refleja el saldo realmente pendiente, no solo el acumulado por fichajes.
-
-### 6. Observaciones finales
+### 5. Observaciones finales
 
 Bloque "Comentarios" con el texto que se introdujo al generar el informe.
 
@@ -309,7 +306,8 @@ Si el empleado compensa parte de la jornada y ficha solo la otra mitad (por ejem
 - Horas teóricas: 8h
 - Horas efectivas: 8h 10m (4h 10m fichadas + 4h compensadas, sin restar la pausa)
 - Diferencia: +0h 10m
-- Y una fila naranja propia con los -4h del día compensatorio disfrutado
+
+El descuento de esas horas compensadas de la bolsa no aparece en el informe: se consulta en [Banco de horas extras](/modulos/banco-horas/).
 
 {: .note }
 > La regla general: la pausa del horario se descuenta solo cuando el día suma **6 horas o más** de fichajes. En días completos el cálculo es el de siempre (total menos pausa); en medias jornadas compensadas o días cortos, las horas fichadas cuentan íntegras.

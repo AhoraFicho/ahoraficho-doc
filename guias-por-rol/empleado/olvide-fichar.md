@@ -94,6 +94,9 @@ Si un día aparece como **"Sin fichajes"** ❌ o con estado **"Incidencia"** ⚠
 2. Se abre un asistente para crear o corregir los fichajes de ese día
 3. Al confirmar, los fichajes se registran como cambios **con trazabilidad**
 
+{: .important }
+> **Días con ausencia**: si tienes **vacaciones de jornada completa**, el día está cubierto por la ausencia y no aparece el botón (no se pueden crear fichajes). En cambio, con una **ausencia de media jornada** (mañana o tarde) sí puedes usar **"Solucionar"**: el asistente te sugiere el horario de la parte que sí trabajaste (la tarde si la ausencia es de mañana, y al revés). Con cualquier **otro tipo de ausencia** (permiso, formación, baja...) también puedes crear los fichajes de ese día.
+
 También puedes solicitar cambios puntuales desde la pantalla de **Cierre Mensual**, que muestra los mismos lápices de "Solicitar cambio" mientras revisas el mes.
 
 ---
@@ -146,6 +149,10 @@ Sí, mientras ese mes no esté cerrado con el cierre mensual. Ten en cuenta que 
 ### ¿La solicitud cambia también la fecha?
 
 No. Solo se solicita una **nueva hora para el mismo día** del fichaje.
+
+### ¿Puedo recuperar los fichajes de un día con vacaciones?
+
+Solo si las vacaciones son de **media jornada** (mañana o tarde): el asistente de "Solucionar" te sugiere el horario de la parte que trabajaste. Con **vacaciones de jornada completa** el día no necesita fichajes y no se pueden crear. Con otros tipos de ausencia (permiso, formación, baja...) sí puedes crear los fichajes del día.
 
 ### ¿Puedo cancelar una solicitud pendiente?
 

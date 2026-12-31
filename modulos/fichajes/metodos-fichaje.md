@@ -8,7 +8,7 @@ nav_order: 1
 # Métodos de Fichaje
 {: .no_toc }
 
-AhoraFicho ofrece 4 métodos diferentes para que los empleados registren su entrada y salida. Cada método está diseñado para diferentes entornos de trabajo y necesidades. El fichaje por código QR estará disponible próximamente.
+AhoraFicho ofrece 5 métodos diferentes para que los empleados registren su entrada y salida. Cada método está diseñado para diferentes entornos de trabajo y necesidades.
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +34,7 @@ AhoraFicho ofrece 4 métodos diferentes para que los empleados registren su entr
 | **📱 App Móvil** | ⭐⭐⭐⭐ | App instalada | Teletrabajo, movilidad |
 | **🔢 PIN** | ⭐⭐⭐⭐⭐ | Solo PIN (6 dígitos) | Fábricas, almacenes |
 | **🏷️ RFID** | ⭐⭐⭐⭐⭐ | Tarjeta/llavero | Oficinas grandes, hoteles |
-| **📷 QR** | — | — | 🔜 Próximamente |
+| **📷 QR** | ⭐⭐⭐⭐⭐ | App o web + escanear el terminal | Entradas con terminal QR y plantilla con móvil |
 
 Cada trabajador puede tener habilitados uno o varios métodos: el Administrador los configura en la ficha del empleado (alta o edición).
 
@@ -263,12 +263,69 @@ Fichar acercando una tarjeta o llavero RFID a un lector conectado a un terminal 
 
 ---
 
-## 5. 📷 Fichaje QR (Próximamente)
+## 5. 📷 Fichaje QR
 
-El fichaje escaneando un código QR desde la app móvil estará disponible próximamente.
+Fichar escaneando con la app o la web el **código QR rotativo** que muestra un terminal en la entrada de la empresa. El código **cambia solo cada pocos segundos**, por lo que una foto o captura del QR deja de servir casi al instante.
+
+{: .important }
+> **El QR no identifica a nadie**: el código solo identifica al **terminal** y al momento del día. Tu identidad viene de tu **sesión** en la app o la web. Esto significa que nadie puede fichar por ti escaneando el QR (o una foto del QR): siempre se registra el fichaje de quien escanea.
+
+### Cómo funciona
+
+1. Tu Administrador habilita el **Fichaje QR** en tu ficha y coloca un **terminal QR** (tablet, TV u ordenador) mostrando el código en la entrada
+2. Abre la app o la web y pulsa el botón de fichaje de la barra superior
+3. Si tienes varios métodos habilitados, se abre una ventana para elegir: **"Fichar normal"** o **"Escanear código QR"**; si solo tienes el QR, se abre directamente la cámara
+4. **Apunta la cámara** al código QR del terminal
+5. En un par de segundos verás la confirmación **"Fichaje registrado"** con la hora, y tus fichajes se actualizan al momento
+
+<!-- ![Fichaje QR](/assets/images/placeholder-fichaje-qr.png) -->
+
+### ¿Por qué el código cambia cada pocos segundos?
+
+El terminal muestra un código distinto cada pocos segundos, y el servidor solo acepta el código **vigente en ese instante** (con unos segundos de margen). Así:
+
+- 📷 **Una foto del QR no sirve**: en cuanto pase el momento, el código está caducado
+- 🔐 **El código no se puede fabricar**: los códigos los genera el servidor con un secreto que nunca sale de él
+- 👤 **No suplanta a nadie**: el fichaje se registra siempre para la persona autenticada que escanea
+
+### Requisitos
+
+- Tener la **sesión iniciada** en la app o la web
+- **Permiso de cámara** para la app o el navegador (la app móvil ya lo gestiona)
+- **Conexión a internet** en el momento del fichaje
+- El navegador web exige una **conexión segura (HTTPS)** para usar la cámara
+
+### Ventajas
+
+✅ **Rápido**: escanear y listo, sin PIN ni contraseñas
+✅ **Sin contacto** ni hardware adicional en el móvil del trabajador
+✅ Un solo terminal QR sirve para toda la plantilla
+✅ El código caducado no sirve para nada: **anti foto y anti reenvío**
+
+### Desventajas
+
+❌ Requiere un terminal (tablet/TV/ordenador) dedicado en la entrada
+❌ Necesitas tener la sesión iniciada en tu app o web
+❌ No disponible si tu horario usa el **fichaje en un paso** (en ese caso se registra la jornada desde el botón **"Registrar Jornada"**)
+
+### Ideal para
+
+- Empresas que quieren un fichaje **rápido y sin contactos** en la entrada
+- Plantillas con **smartphone** que no quieren depender de tarjetas ni PINs
+- Entradas donde ya hay una pantalla o tablet disponible
+
+### Configurar el terminal QR
+
+**Para Administradores:**
+1. Ve a **"Configuraciones"** → **"Dispositivos"** y crea un dispositivo con modo **"Terminal QR (fichaje rotativo)"** asociado al edificio de la entrada
+2. Abre en el tablet/TV/ordenador la url del dispositivo (el mismo QR de dispositivo que en los demás terminales) y pulsa a pantalla completa: la pantalla queda en **modo kiosco** mostrando el reloj y el QR rotativo, sin acceso a ninguna otra función
+3. Habilita el **Fichaje QR** en la ficha de cada trabajador que vaya a usarlo
+
+{: .tip }
+> Al guardar un dispositivo en modo **Terminal QR**, el sistema genera automáticamente su secreto de firma: no hay que configurar nada más.
 
 {: .note }
-> **No confundir**: El código QR actual de la plataforma sirve para **configurar y acceder a la app móvil** (se genera desde el menú **"Descargar APP"**), no para fichar. Ver [Descarga App Móvil](/primeros-pasos/descarga-app-movil/).
+> **No confundir**: El código QR de **"Descargar APP"** sirve para **configurar y acceder a la app móvil**, no para fichar. Ver [Descarga App Móvil](/primeros-pasos/descarga-app-movil/).
 
 ---
 
@@ -282,13 +339,15 @@ El fichaje escaneando un código QR desde la app móvil estará disponible próx
 | **App Móvil** | Smartphone | App instalada | ✅ Sí | No |
 | **PIN** | Terminal compartido | Navegador (modo kiosco) | ✅ Sí | Dispositivo terminal |
 | **RFID** | Lector RFID + terminal | — | ✅ Sí | Lector + tarjetas |
+| **QR** | Terminal con pantalla (tablet/TV/ordenador) | Navegador (modo kiosco) | ✅ Sí | Dispositivo terminal |
 
 ### Velocidad de fichaje
 
 1. **RFID**: 1 segundo ⚡⚡⚡⚡⚡
-2. **PIN**: 3 segundos ⚡⚡⚡⚡
-3. **App Móvil**: 5 segundos ⚡⚡⚡⚡
-4. **Web**: 10 segundos ⚡⚡⭐
+2. **QR**: 3-5 segundos ⚡⚡⚡⚡⚡
+3. **PIN**: 3 segundos ⚡⚡⚡⚡
+4. **App Móvil**: 5 segundos ⚡⚡⚡⚡
+5. **Web**: 10 segundos ⚡⚡⭐
 
 ---
 
@@ -316,8 +375,10 @@ Las empresas pueden habilitar **múltiples métodos** simultáneamente, incluso 
 
 Los métodos se habilitan **por empleado**, no globalmente:
 
-- En el **alta de trabajador** (sección **"Métodos de Fichaje Permitidos"**): Fichaje Web y Fichaje Móvil vienen activados por defecto; Fichaje PIN y Fichaje RFID se activan introduciendo el PIN de 6 dígitos o el Tag RFID.
-- En la **edición del trabajador** (Configuraciones → Trabajadores → Editar): se pueden activar o desactivar los métodos en cualquier momento.
+- En el **alta de trabajador** (sección **"Métodos de Fichaje Permitidos"**): Fichaje Web y Fichaje Móvil vienen activados por defecto; Fichaje PIN y Fichaje RFID se activan introduciendo el PIN de 6 dígitos o el Tag RFID, y **Fichaje QR** se activa con su check (no requiere ningún dato adicional).
+- En la **edición del trabajador** (Configuraciones → Trabajadores → Editar): se pueden activar o desactivar los métodos en cualquier momento, incluido el **Fichaje QR**.
+
+El **Fichaje QR** no requiere dar de alta ningún dato personal (ni PIN ni tarjeta): basta con activar el check en la ficha del trabajador y tener un terminal QR creado. Quien lo tenga activo verá la opción de **escanear el QR** al pulsar el botón de fichaje.
 
 👉 [Ver guía: Dar de Alta Empleados](/guias-por-rol/administrador/dar-alta-empleados/)
 
@@ -332,6 +393,10 @@ Sí, puedes fichar con cualquier método que tengas habilitado.
 ### ¿Qué método es más seguro?
 
 Todos son seguros. RFID es más difícil de suplantar que el PIN (que alguien podría ver al marcarlo).
+
+### ¿Pueden pasarme el QR por foto para fichar por mí?
+
+No. El código QR rotativo **no contiene tu identidad**: solo identifica al terminal y al momento. El fichaje se registra siempre para la persona con **sesión iniciada** que escanea, y el código de una foto **caduca a los pocos segundos**.
 
 ### ¿El PIN puede repetirse entre empleados?
 

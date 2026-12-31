@@ -37,6 +37,19 @@ Las vacaciones son días de ausencia retribuida que los empleados pueden solicit
 
 ---
 
+## Bolsas por tipo de ausencia
+
+En **Ausencias Máximas**, selecciona el trabajador, el año y el tipo de ausencia. Introduce los días y la caducidad y guarda. En la creación masiva elige también el tipo. Las bolsas anteriores corresponden a **Vacaciones**.
+
+| Configuración | Resultado |
+|---|---|
+| Vacaciones sin bolsa | No se pueden solicitar. |
+| Otro tipo sin bolsa para el año | Sin límite de días para ese tipo. |
+| Bolsa de 0 días | No aporta saldo. Solo se puede consumir un arrastre válido del mismo tipo. |
+| Bolsa de 1,5 días | Permite una jornada completa y media, o tres medias jornadas. |
+
+Se consume primero el saldo más antiguo del mismo tipo que siga vigente para la fecha solicitada. Las solicitudes pendientes reservan saldo; aprobarlas mantiene la reserva y rechazarlas o eliminarlas la libera. Las horas máximas anuales se configuran con Vacaciones.
+
 ## Asignar vacaciones anuales a un empleado
 
 ### Paso 1: Acceder a la gestión de empleados

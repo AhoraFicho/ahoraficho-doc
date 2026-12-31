@@ -9,7 +9,7 @@ nav_order: 6
 # Mi Perfil
 {: .no_toc }
 
-Cómo gestionar tu perfil personal, cambiar contraseña y configurar notificaciones.
+Cómo gestionar tu perfil personal, cambiar contraseña, activar la verificación en dos pasos y configurar notificaciones.
 {: .fs-6 .fw-300 }
 
 ---
@@ -111,6 +111,52 @@ Desde tu perfil puedes configurar qué notificaciones recibes y por qué canal:
 
 ---
 
+## Verificación en Dos Pasos (2FA)
+
+### Qué es
+
+La **verificación en dos pasos** añade una capa extra de seguridad a tu cuenta: al iniciar sesión, además de tu contraseña te pediremos un **código de 6 dígitos** que genera una app autenticadora en tu móvil (Google Authenticator, Microsoft Authenticator, Authy…). Así, aunque alguien conociera tu contraseña, no podría entrar sin tu móvil.
+
+Es **opcional**: puedes activarla y desactivarla cuando quieras.
+
+### Activar la verificación en dos pasos
+
+1. Ve a **"Mi Perfil"** → **"Verificación en dos pasos"** (menú lateral del perfil)
+2. Pulsa **"Configurar ahora"**
+3. Abre tu app autenticadora en el móvil y **escanea el código QR** que aparece en pantalla
+   - Si no puedes escanearlo, pulsa el botón de copiar junto a la **clave manual** e introdúcela en tu app
+4. Introduce el **código de 6 dígitos** que te muestra la app y pulsa **"Verificar y activar"**
+5. Aparecerán tus **10 códigos de recuperación**: guárdalos en un lugar seguro
+
+{: .important }
+> Los **códigos de recuperación** solo se muestran una vez. Cada uno sirve para iniciar sesión **una sola vez** si no tienes acceso a tu app autenticadora (móvil perdido, cambiado o sin batería). Guarda una copia fuera del móvil.
+
+### Iniciar sesión con 2FA activado
+
+1. Inicia sesión con tu usuario y contraseña como siempre
+2. Aparecerá la pantalla de **"Verificación en dos pasos"**: introduce el código de 6 dígitos de tu app
+3. Marca **"Recordar este dispositivo"** si no quieres escribir el código en ese navegador cada vez
+
+Si pierdes el acceso a tu app, usa uno de tus **códigos de recuperación** en el mismo paso.
+
+### Generar nuevos códigos de recuperación
+
+Si has usado alguno o sospechas que alguien los vio:
+
+1. Ve a **"Mi Perfil"** → **"Verificación en dos pasos"**
+2. Pulsa **"Generar nuevos códigos"**
+3. Confirma: los códigos anteriores dejan de ser válidos y se muestran 10 nuevos
+
+### Desactivar la verificación en dos pasos
+
+1. Ve a **"Mi Perfil"** → **"Verificación en dos pasos"**
+2. Pulsa **"Desactivar"** y confirma
+
+{: .warning }
+> Si cambias de móvil, **desactiva el 2FA y vuelve a configurarlo** con la nueva app. Si ya no tienes acceso ni al móvil ni a tus códigos de recuperación, pide a tu Administrador que **libere la verificación en dos pasos** desde tu ficha: después podrás configurarla de nuevo aquí.
+
+---
+
 ## Descargar mis datos (RGPD)
 
 ### Ejercer tus derechos de privacidad
@@ -197,6 +243,7 @@ Si ves información incorrecta en tu perfil:
 **✅ Haz:**
 - Usa una contraseña fuerte y única
 - Cámbiala periódicamente (cada 3-6 meses)
+- Activa la [verificación en dos pasos](#verificación-en-dos-pasos-2fa)
 - Cierra sesión en equipos compartidos
 - No compartas tus credenciales con nadie
 - Activa notificaciones para estar informado

@@ -43,16 +43,17 @@ Ve a **"Mi Trabajo" → "Mi bolsa de horas"**. Verás:
 
 ### Solicitar día compensatorio
 
-1. Pulsa **"Solicitar día compensatorio"**
-2. Indica la **fecha** del día libre (fecha futura)
-3. Indica **cuántas horas quieres usar** (0 = día completo de tu horario)
-4. Verás el **coste del día** según el multiplicador
-5. Añade un motivo (opcional) y envía
+Los días compensatorios se piden como una ausencia más, desde **"Mi Trabajo" → "Mis ausencias"**, eligiendo el tipo **"Compensatorio"** (también puede crearlo directamente un **Administrador** desde **"Bolsa horas extras"**).
 
-Validaciones: no puedes solicitarlo sobre un día con ausencia ya registrada ni en un **festivo**, y necesitas saldo suficiente.
+1. En **"Mis ausencias"**, selecciona el día en el calendario: se abre el formulario **"Nueva petición"**
+2. Elige el tipo **"Compensatorio"**
+3. Indica la **duración**: déjala **sin duración** para un día completo (se descuenta la jornada de tu horario de ese día) o elige los minutos sueltos que vas a disfrutar
+4. Añade un motivo (opcional) y pulsa **"Guardar"**
+
+La solicitud sigue el **flujo normal de aprobación** de ausencias: la aprueba tu responsable. Al aprobarse, las horas se descuentan de tu bolsa automáticamente.
 
 {: .important }
-> La solicitud crea una ausencia de tipo **"Compensatorio"** que sigue el **flujo normal de aprobación** de ausencias: la aprueba tu responsable. Al aprobarse, las horas se descuentan del banco automáticamente.
+> En **"Mi bolsa de horas"** ya no hay botón para pedir el día: desde esa pantalla solo se solicita la **compensación económica**. El saldo se comprueba al aprobar la ausencia: si no alcanza, el responsable ve un aviso y las horas no se descuentan.
 
 ### Solicitar compensación económica
 
@@ -93,7 +94,7 @@ Menú **"Reportes" → "Bolsa horas extras"** (Administradores y SuperAdmin):
 - La acumulación puede incluir ajustes automáticos (reconciliación) para corregir desviaciones
 
 {: .important }
-> **Ausencias y bolsa**: las ausencias aprobadas que **no son vacaciones** (bajas, permisos sin sueldo, asuntos propios...) no perdonan el horario del día: si el trabajador no cubre la jornada, la bolsa registra el tiempo no trabajado como horas negativas. Las **vacaciones** siguen siendo días neutros que no generan ni positivos ni negativos.
+> **Ausencias y bolsa**: las ausencias aprobadas de un tipo que **cuenta como tiempo efectivo** (permisos retribuidos, teletrabajo, citas...) cubren solo la parte de la jornada que el trabajador no fichó: lo que falte resta y, si ese día fichó la jornada completa, la ausencia no añade horas extras. Los días **compensatorios** (pagados con la bolsa) computan enteros, porque su coste ya se descuenta aparte. Las ausencias aprobadas de un tipo que **no cuenta como tiempo efectivo** (permisos sin sueldo, asuntos propios...) no perdonan el horario del día: si el trabajador no cubre la jornada, la bolsa registra el tiempo no trabajado como horas negativas. Las **vacaciones** y los tipos marcados como **"No cuenta para la jornada"** son días neutros que no generan ni positivos ni negativos.
 
 {: .note }
 > **Festivos, días de descanso y días sin horario**: en esos días todo lo fichado cuenta como **positivo** (el horario del día es 0); nunca se generan horas negativas, ni aunque se fiche poco. Un trabajador **sin horario asignado** también acumula en positivo lo que fiche. Además, los días con **fichajes incompletos** (una entrada sin su salida) no registran nada hasta corregirse. Este criterio es el mismo que muestran los reportes como "Diferencia Ajustada", de modo que la bolsa y los reportes siempre cuadran.
@@ -102,7 +103,13 @@ Menú **"Reportes" → "Bolsa horas extras"** (Administradores y SuperAdmin):
 > **Media jornada de vacaciones**: la bolsa procesa el día con la jornada de la parte trabajada (mañana o tarde según el corte del horario), igual que el informe mensual.
 
 {: .note }
+> **Periodos de contratación**: la bolsa solo calcula los días en los que el trabajador está contratado: si tiene periodos de contratación, los comprendidos en alguno de ellos (inicio y fin incluidos); si no tiene ninguno, desde su fecha de alta. Antes del alta, entre dos contratos o después de un contrato temporal cerrado no se generan horas negativas, y el **reset y recálculo** elimina las acumulaciones de esos días.
+
+{: .note }
 > **Pausa de comida solo en jornadas de 6 horas o más**: el descuento de pausa configurado en el horario se aplica cuando el día suma 6 horas o más de fichajes. En jornadas más cortas (por ejemplo, compensar media jornada y fichar solo la otra mitad) no se llegó a hacer la comida y las horas fichadas cuentan íntegras: el día compensado no arrastra una hora de comida fantasma ni genera horas negativas falsas.
+
+{: .note }
+> **Sin pausa en los días sin horario**: el descuento de pausa de un horario no debe configurarse en los días que no tienen horario (por ejemplo sábado y domingo en un horario de lunes a viernes). En esos días todo lo fichado cuenta como extra íntegro, sin restar la comida. Las pausas que en versiones anteriores se copiaron a los días sin horario se eliminan automáticamente al actualizar la plataforma.
 
 {: .note }
 > **Turnos que empiezan a las 00:00**: si el horario de un día empieza a medianoche (ej. turno nocturno 00:00-08:00), esas horas cuentan como jornada normal. Solo se acumulan como extras las horas que superen el horario del día, igual que en cualquier otro turno.
@@ -123,6 +130,23 @@ Si no se indica ninguna fecha, el pago se valida contra el saldo actual y se reg
 
 ---
 
+## Días ya pagados o compensados que cambian después
+
+Lo que ya está **pagado** o ya se ha **disfrutado** como día compensatorio no se reescribe nunca. Pero si después cambian los datos de ese día (se corrige un fichaje, se modifica su horario o se aprueba una ausencia), al recalcularlo la bolsa ajusta automáticamente la diferencia con un movimiento propio del día, reconocible por su observación: **«Regularización del dd/mm: día ya pagado o compensado cuyos datos cambiaron después»**.
+
+- Si el día quedó **por debajo** de lo que constaba (por ejemplo, una salida corregida a una hora anterior), la diferencia aparece como **horas debidas**.
+- Si quedó **por encima**, la diferencia aparece como **horas extras pendientes**, listas para compensar o pagar.
+- Recalcular otra vez sin cambios no genera movimientos duplicados.
+- Si un administrador **anuló a mano** algún movimiento del día, ese día respeta la decisión y no se regulariza.
+- Para revertir una regularización usa **anular**, no eliminar: un movimiento eliminado volvería a generarse en el siguiente recálculo del día.
+
+Los informes diario, semanal y mensual muestran estos días con la diferencia real de sus fichajes, así que vuelven a cuadrar con la bolsa.
+
+{: .note }
+> Editar un horario (bloques o pausa) se aplica a partir de ese momento: los días ya calculados no se recalculan solos. Para aplicar el cambio a días anteriores usa **"Reset y recálculo"** con el rango de fechas.
+
+---
+
 ## Corregir movimientos: anular o eliminar
 
 Desde el detalle de una bolsa (**"Reportes" → "Bolsa horas extras" → detalle de un trabajador**), cada movimiento muestra acciones en la primera columna:
@@ -131,7 +155,7 @@ Desde el detalle de una bolsa (**"Reportes" → "Bolsa horas extras" → detalle
 
 - El botón de **anular** (flecha de vuelta) crea un movimiento inverso que compensa el original y pide indicar un **motivo**
 - El movimiento original pasa a estado **"Anulada"** y deja de contar, pero se conserva para auditoría
-- La **contrapartida** de la anulación aparece como **"Anulada"** (con el movimiento que cancela al pasar el cursor): no es una deuda ni un consumo real, solo el marcador que cancela el original
+- La **contrapartida** de la anulación aparece como **"Anulada"** (con el movimiento que cancela al pasar el cursor): no es una deuda, un consumo ni unas horas nuevas, solo el marcador que cancela al original. **Ninguno de los dos movimientos cuenta** en el saldo de la bolsa ni en los totales de los informes: anular deja el saldo exactamente como estaba antes del movimiento anulado
 - Es la opción recomendada para corregir pagos, consumos o acumulaciones dejando traza
 
 ### Eliminar movimiento (solo SuperAdmin autorizado)
@@ -140,6 +164,7 @@ Desde el detalle de una bolsa (**"Reportes" → "Bolsa horas extras" → detalle
 - Pide indicar un **motivo**, que queda registrado en la auditoría
 - No está disponible para movimientos de **día compensatorio** (se corrigen eliminando la ausencia correspondiente) ni para movimientos que ya tienen consumos o pagos vinculados
 - Úsalo solo para limpiar registros erróneos sin recorrido (por ejemplo, acumulaciones generadas por fichajes que luego se borraron)
+- Las **regularizaciones** de días ya pagados o compensados no deben eliminarse: si los datos del día siguen siendo distintos, volverían a generarse al recalcularlo. Para anularlas usa **anular**
 
 {: .warning }
 > Eliminar un movimiento **no se puede deshacer**. Si necesitas conservar la traza del error, usa **anular** en su lugar.
@@ -163,7 +188,10 @@ Depende de cómo lo configure tu empresa: una bolsa puede tener **fecha de caduc
 
 ### ¿Un día compensatorio cuesta lo mismo que las horas que tengo?
 
-Depende del **multiplicador** configurado por tu empresa (ej: con x1,5, un día de 8h cuesta 12h de banco). El coste exacto se muestra antes de enviar la solicitud.
+Un día completo cuesta **la jornada de tu horario para ese día**, calculada con el horario que tengas vigente en la fecha elegida: por ejemplo, 7h35 en un horario de 8:30 a 16:35 con 30 minutos de pausa, no una jornada fija de 8 horas. Elige un día con horario: en un día sin horario (un descanso) no hay jornada que compensar y no se descuenta nada.
+
+- Si lo pides desde **"Mis ausencias"** sin duración, ese es el coste: la jornada de tu horario.
+- Si lo crea un Administrador desde **"Bolsa horas extras"**, se aplica además el **multiplicador** configurado por tu empresa (ej: con x1,5, un día de 8h cuesta 12h de banco) y el coste se muestra en el formulario antes de crearlo.
 
 ### ¿Quién aprueba cada tipo de solicitud?
 
@@ -172,7 +200,7 @@ Depende del **multiplicador** configurado por tu empresa (ej: con x1,5, un día 
 
 ### ¿Puedo solicitar medio día compensatorio?
 
-Sí: indica las horas concretas a usar (0 = día completo). El sistema validará que te alcancen para el horario del día elegido.
+Sí: al pedir la ausencia de tipo **Compensatorio**, indica la **duración** en minutos (por ejemplo, 240 para media jornada). Si la dejas sin duración se descuenta el día completo.
 
 ### Se eliminaron fichajes de un día y la bolsa quedó con horas de más, ¿qué hago?
 
@@ -192,3 +220,4 @@ Desde la versión actual, crear, editar o eliminar fichajes desde la gestión de
 - 👉 [Solicitar Vacaciones (tipo Compensatorio)](/guias-por-rol/empleado/solicitar-vacaciones/)
 - 👉 [Módulo de Fichajes](/modulos/fichajes/)
 - 👉 [Reporte de Impuntualidades](/reportes/reporte-impuntualidades/)
+- 👉 [AhoraFicho IA](/modulos/asistente-ia/)

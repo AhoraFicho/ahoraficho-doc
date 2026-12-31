@@ -64,7 +64,7 @@ Cada día del listado muestra un estado:
 |--------|-------|-------------|
 | **Correcto** | ✅ check-circle (verde) | Jornada completa, fichajes pares (todas las entradas con su salida) |
 | **Incidencia** | ⚠️ alert-circle (ámbar) | Algo no cuadra: fichajes impares (falta salida), fuera de horario... Incluye botón **"Solucionar"** |
-| **Ausencia** | 📅 calendar-check | Día con ausencia aprobada (vacaciones, baja...). Muestra el tipo y, si cubre la jornada, la etiqueta "Efectivo" |
+| **Ausencia** | 📅 calendar-check | Día con ausencia aprobada (vacaciones, baja...). Muestra el tipo y, si cubre la jornada, la etiqueta "Efectivo". Si la ausencia **no son vacaciones de jornada completa** y no fichaste nada, incluye botón **"Solucionar"** |
 | **Sin fichajes** | ❌ x-circle (rojo) | No hay ningún fichaje ese día laborable. Incluye botón **"Solucionar"** |
 
 ### Los fichajes del día
@@ -88,7 +88,7 @@ Junto a cada fichaje verás el **icono del lápiz** ✏️ (*"Solicitar cambio"*
 
 👉 [¿Olvidé Fichar?](/guias-por-rol/empleado/olvide-fichar/)
 
-Si el día está **"Sin fichajes"** o con **"Incidencia"**, usa el botón **"Solucionar"**.
+Si el día está **"Sin fichajes"** o con **"Incidencia"**, usa el botón **"Solucionar"**. Si el día tiene una **ausencia** que no son vacaciones de jornada completa y no fichaste nada, también verás el botón **"Solucionar"** para crear los fichajes de la parte trabajada.
 
 ---
 

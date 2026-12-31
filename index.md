@@ -26,7 +26,7 @@ AhoraFicho.es es una plataforma web de **control horario digital** diseñada esp
 - ✅ **Control horario digital** conforme al RD 8/2019
 - 📱 **Multiplataforma**: Web, iOS y Android
 - 📍 **Geolocalización** opcional para fichajes
-- 🔒 **Múltiples métodos de fichaje**: Web, App, PIN, RFID (QR próximamente)
+- 🔒 **Múltiples métodos de fichaje**: Web, App, PIN, RFID y QR rotativo
 - 🔏 **Cierre mensual con firma** del trabajador
 - 📊 **Reportes completos** para inspecciones de trabajo
 - 🏢 **Sistema modular** adaptable a cada empresa

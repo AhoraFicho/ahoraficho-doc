@@ -33,6 +33,7 @@ AhoraFicho se organiza en módulos: dos siempre activos por requerimiento legal 
 | **[Entregas de material](/modulos/entregas-de-material/)** | Entrega de equipos y documentos PDF con firma del trabajador |
 | **[Espacios](/modulos/espacios/)** | Reserva de salas, escritorios y recursos compartidos con calendario y aprobaciones |
 | **[Entregas de material](/modulos/entregas/)** | Entrega de EPIs, uniformes y herramientas con firma de recogida y avisos de renovación |
+| **[AhoraFicho IA](/modulos/asistente-ia/)** | Consulta horarios, fichajes y vacaciones en una conversación privada |
 
 {: .note }
 > La activación de los módulos opcionales la realiza el equipo de AhoraFicho según el plan contratado. Contacta con soporte@ahoraficho.es.

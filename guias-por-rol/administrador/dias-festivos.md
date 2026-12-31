@@ -329,6 +329,8 @@ Si tienes problemas configurando los festivos:
 
 ## Guías relacionadas
 
+- [API de festivos y calendarios laborales](/guias-por-rol/administrador/api-calendarios/)
+
 - 👉 [Gestión de Edificios](/guias-por-rol/administrador/gestion-edificios/)
 - 👉 [Asignar Vacaciones](/guias-por-rol/administrador/asignar-vacaciones/)
 - 👉 [Crear Horarios](/guias-por-rol/administrador/crear-horarios/)
